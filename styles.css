@@ -5,22 +5,6 @@ box-sizing:border-box;
 font-family:'Poppins',sans-serif;
 }
 
-/* TOP BAR */
-
-.top-bar{
-background:#000;
-color:#bbb;
-font-size:14px;
-padding:8px 8%;
-}
-
-.top-info{
-display:flex;
-justify-content:space-between;
-max-width:1200px;
-margin:auto;
-}
-
 html{
 scroll-behavior:smooth;
 }
@@ -38,7 +22,7 @@ position:relative;
 display:flex;
 align-items:center;
 justify-content:space-between;
-padding:30px 8%;
+padding:20px 8%;
 background:#0b0b0b;
 border-bottom:2px solid #d4af37;
 }
@@ -46,42 +30,41 @@ border-bottom:2px solid #d4af37;
 .logo{
 display:flex;
 align-items:center;
-gap:18px;
+gap:15px;
 }
 
 .logo img{
-height:80px;
+height:65px;
 }
 
 .logo-text h1{
-font-size:34px;
+font-size:28px;
 color:#d4af37;
-line-height:1;
 font-weight:600;
-letter-spacing:1px;
 }
 
 .logo-text span{
-font-size:16px;
-letter-spacing:3px;
-color:#bbb;
+font-size:13px;
+letter-spacing:2px;
+color:#aaa;
 text-transform:uppercase;
 }
 
-/* PERFECTLY CENTERED NAV */
+/* CENTER NAV PROPERLY */
 
 nav{
 position:absolute;
 left:50%;
 transform:translateX(-50%);
 display:flex;
-gap:35px;
+gap:30px;
 }
 
 nav a{
 text-decoration:none;
 color:white;
 font-weight:500;
+transition:0.3s;
 }
 
 nav a:hover{
@@ -93,20 +76,27 @@ color:#d4af37;
 .call-btn{
 background:#d4af37;
 color:black;
-padding:10px 20px;
+padding:10px 18px;
 border-radius:5px;
 text-decoration:none;
 font-weight:600;
+transition:0.3s;
 }
+
+.call-btn:hover{
+background:#c19b2e;
+}
+
 /* HERO */
 
 .hero{
-height:95vh;
+height:90vh;
 display:flex;
 align-items:center;
 justify-content:center;
 text-align:center;
-background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85)),
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.85)),
 url("https://images.unsplash.com/photo-1503387762-592deb58ef4e");
 background-size:cover;
 background-position:center;
@@ -117,30 +107,30 @@ max-width:700px;
 }
 
 .hero h2{
-font-size:52px;
-margin-bottom:10px;
+font-size:48px;
+margin-bottom:15px;
 }
 
 .hero p{
-color:#aaa;
+color:#bbb;
 font-size:18px;
-margin-bottom:25px;
+margin-bottom:30px;
 }
 
 .hero-btn{
 display:inline-block;
-padding:14px 32px;
+padding:14px 30px;
 background:#d4af37;
 color:black;
 font-weight:600;
-font-size:16px;
-border-radius:4px;
+border-radius:5px;
 text-decoration:none;
 transition:0.3s;
 }
 
 .hero-btn:hover{
 background:#c19b2e;
+transform:translateY(-2px);
 }
 
 /* SERVICES */
@@ -151,7 +141,7 @@ text-align:center;
 }
 
 .services h2{
-font-size:36px;
+font-size:34px;
 margin-bottom:40px;
 }
 
@@ -163,10 +153,16 @@ gap:30px;
 
 .card{
 background:#141922;
-padding:35px;
+padding:30px;
 border-radius:10px;
 border:1px solid #222;
 transition:0.3s;
+}
+
+.card i{
+font-size:28px;
+margin-bottom:15px;
+color:#d4af37;
 }
 
 .card:hover{
@@ -189,13 +185,88 @@ text-align:center;
 
 .about h2{
 margin-bottom:20px;
-font-size:34px;
+font-size:32px;
 }
 
 .about p{
 max-width:700px;
-margin:auto;
+margin:10px auto;
 color:#aaa;
+}
+
+/* APPROACH */
+
+.approach{
+padding:80px 8%;
+background:#0f172a;
+text-align:center;
+}
+
+.approach h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.approach .subtitle{
+max-width:700px;
+margin:0 auto 50px;
+color:#cbd5f5;
+}
+
+.approach-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.approach-box{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.approach-box:hover{
+transform:translateY(-5px);
+background:#334155;
+}
+
+.approach-box h3{
+margin-bottom:10px;
+color:#d4af37;
+}
+
+/* CTA STRIP */
+
+.cta-strip{
+background:#d4af37;
+color:black;
+text-align:center;
+padding:60px 20px;
+}
+
+.cta-strip h2{
+font-size:28px;
+margin-bottom:10px;
+}
+
+.cta-strip p{
+margin-bottom:20px;
+}
+
+.cta-button{
+display:inline-block;
+background:black;
+color:white;
+padding:12px 25px;
+border-radius:5px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.cta-button:hover{
+background:#222;
 }
 
 /* CONTACT */
@@ -241,6 +312,11 @@ padding:14px;
 cursor:pointer;
 border-radius:5px;
 font-weight:600;
+transition:0.3s;
+}
+
+button.submit:hover{
+background:#c19b2e;
 }
 
 /* FOOTER */
@@ -248,7 +324,7 @@ font-weight:600;
 footer{
 background:#0a0d12;
 text-align:center;
-padding:30px;
+padding:25px;
 color:#777;
 margin-top:40px;
 font-size:14px;
@@ -265,13 +341,8 @@ cursor:pointer;
 @media (max-width:768px){
 
 header{
-grid-template-columns:1fr;
+flex-direction:column;
 gap:15px;
-text-align:center;
-}
-
-.logo{
-justify-content:center;
 }
 
 nav{
@@ -280,21 +351,19 @@ flex-direction:column;
 gap:15px;
 background:#0b0b0b;
 padding:15px 0;
+position:static;
+transform:none;
 }
 
 nav.active{
 display:flex;
 }
 
-.call-btn{
-margin:auto;
-}
-
 .menu-toggle{
 display:block;
 position:absolute;
 left:20px;
-top:30px;
+top:20px;
 }
 
 .hero{
@@ -303,31 +372,101 @@ padding:120px 20px;
 }
 
 .hero h2{
+font-size:32px;
+}
+
+.services, .about, .contact, .approach{
+padding:60px 20px;
+}
+
+}
+
+.testimonials{
+padding:80px 8%;
+background:#10151d;
+text-align:center;
+}
+
+.testimonials h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.testimonials .subtitle{
+color:#aaa;
+margin-bottom:50px;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.testimonial-card{
+background:#141922;
+padding:25px;
+border-radius:10px;
+border:1px solid #222;
+font-style:italic;
+transition:0.3s;
+}
+
+.testimonial-card:hover{
+transform:translateY(-5px);
+background:#1b2330;
+}
+
+.testimonial-card span{
+display:block;
+margin-top:15px;
+color:#d4af37;
+font-style:normal;
+font-weight:600;
+}
+
+.why-us{
+padding:80px 8%;
+text-align:center;
+background:#0c0f14;
+}
+
+.why-us h2{
 font-size:34px;
+margin-bottom:10px;
 }
 
-.hero p{
-font-size:16px;
+.why-us .subtitle{
+color:#aaa;
+margin-bottom:50px;
 }
 
-.services{
-padding:60px 20px;
+.why-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
 }
 
-.service-grid{
-grid-template-columns:1fr;
+.why-card{
+background:#141922;
+padding:30px;
+border-radius:10px;
+border:1px solid #222;
+transition:0.3s;
 }
 
-.about{
-padding:60px 20px;
+.why-card i{
+font-size:28px;
+color:#d4af37;
+margin-bottom:15px;
 }
 
-.contact{
-padding:60px 20px;
+.why-card:hover{
+transform:translateY(-6px);
+background:#1b2330;
 }
 
-form{
-width:100%;
-}
-
+.why-card h3{
+margin-bottom:10px;
+color:#d4af37;
 }
